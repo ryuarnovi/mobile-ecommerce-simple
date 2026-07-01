@@ -4,30 +4,30 @@ Aplikasi mobile berbasis Flutter yang berfungsi sebagai katalog dan toko online 
 
 ---
 
-## 🚀 Fitur Utama
+## Fitur Utama
 
-### 🔑 Autentikasi & Manajemen Pengguna
+### Autentikasi & Manajemen Pengguna
 *   **Registrasi & Login**: Akun konsumen baru dengan validasi input.
 *   **Profil Pengguna**: Lihat dan perbarui detail profil (nama, alamat, nomor telepon, kota, provinsi, kode pos).
 *   **Ganti Password**: Ubah password akun secara aman langsung dari aplikasi.
 
-### 📦 Katalog Produk
+### Katalog Produk
 *   **Daftar Produk**: Menampilkan daftar mouse gaming dengan filter kategori/merek, pencarian, dan visualisasi gambar.
 *   **Detail Produk**: Informasi lengkap mengenai nama produk, harga, stok, brand, deskripsi, dan statistik views.
 
-### 🛒 Keranjang Belanja & Checkout
+### Keranjang Belanja & Checkout
 *   **Keranjang Belanja**: Tambah produk, ubah jumlah pesanan, dan hapus item belanjaan.
 *   **Integrasi RajaOngkir**: Memilih provinsi dan kota tujuan pengiriman secara dinamis langsung dari database RajaOngkir.
 *   **Hitung Ongkir**: Menghitung biaya pengiriman secara otomatis berdasarkan kurir pilihan (JNE, POS, TIKI).
 *   **Checkout**: Membuat pesanan baru dengan detail pengiriman dan metode pembayaran transfer.
 
-### 🧾 Transaksi & Riwayat
+### Transaksi & Riwayat
 *   **Riwayat Pesanan**: Melihat status pesanan saat ini (Belum Dibayar, Diproses, Dikirim, Selesai).
 *   **Unggah Bukti Pembayaran**: Upload bukti transfer (menggunakan kamera/galeri) untuk verifikasi admin.
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 *   **Frontend**: Flutter (Dart)
 *   **Backend API**: PHP Native
@@ -36,7 +36,7 @@ Aplikasi mobile berbasis Flutter yang berfungsi sebagai katalog dan toko online 
 
 ---
 
-## 📂 Struktur Direktori Utama
+## Struktur Direktori Utama
 
 ```text
 katalog_mousegaming/
@@ -59,24 +59,24 @@ katalog_mousegaming/
 
 ---
 
-## ⚙️ Petunjuk Setup & Instalasi (Windows & macOS)
+## Petunjuk Setup & Instalasi (Windows & macOS)
 
 ### 1. Persiapan Database (MySQL via XAMPP)
-#### 🔹 Di Windows:
+#### Di Windows:
 1. Unduh dan instal **[XAMPP untuk Windows](https://www.apachefriends.org/)**.
 2. Buka **XAMPP Control Panel** lalu klik tombol **Start** pada modul **Apache** dan **MySQL**.
 3. Buka browser dan kunjungi **http://localhost/phpmyadmin**.
 4. Buat database baru bernama `katalog_mouse`.
 5. Pilih tab **Import**, unggah file [schema.sql](api_atlanta/schema.sql), lalu klik tombol **Import** (atau **Go**).
 
-#### 🔹 Di macOS:
+#### Di macOS:
 1. Aktifkan server Apache dan MySQL lokal Anda (melalui XAMPP macOS, MAMP, atau homebrew).
 2. Buat database `katalog_mouse` dan import file [schema.sql](api_atlanta/schema.sql).
 
 ---
 
 ### 2. Setup Backend API (PHP)
-#### 🔹 Di Windows:
+#### Di Windows:
 Ada dua opsi untuk menjalankan backend API PHP di Windows:
 *   **Cara A (Menggunakan folder htdocs XAMPP)**:
     1. Salin folder `api_atlanta` ke dalam folder `C:\xampp\htdocs\`.
@@ -90,7 +90,7 @@ Ada dua opsi untuk menjalankan backend API PHP di Windows:
        ```
     3. URL API Anda akan aktif di alamat: `http://localhost:8080/`.
 
-#### 🔹 Di macOS:
+#### Di macOS:
 1. Pastikan file `.env` di folder `api_atlanta` sudah dikonfigurasi dengan benar.
 2. Anda bisa menjalankan built-in server PHP di folder `api_atlanta` melalui terminal:
    ```bash
@@ -141,7 +141,7 @@ Ada dua opsi untuk menjalankan backend API PHP di Windows:
 
 ---
 
-## 📱 Cara Menjalankan & Menghubungkan HP Android ke PC Windows
+## Cara Menjalankan & Menghubungkan HP Android ke PC Windows
 
 Jika Anda ingin mendeploy dan menjalankan aplikasi langsung di HP fisik Anda menggunakan koneksi **Wireless Debugging (Tanpa Kabel)** di Windows:
 
@@ -178,7 +178,7 @@ flutter run
 
 ---
 
-## 🌐 Catatan Penting: Jaringan Kampus / Timeout RajaOngkir
+## Catatan Penting: Jaringan Kampus / Timeout RajaOngkir
 > [!IMPORTANT]
 > Jika Anda berada di jaringan internet yang memblokir akses ke server RajaOngkir (seperti Wi-Fi kampus/kantor), backend PHP project ini telah dilengkapi dengan sistem **Offline Mock Fallback**. 
 > Backend akan mendeteksi gangguan jaringan secara otomatis dan menyajikan data wilayah serta kalkulasi ongkir simulasi (offline) agar proses checkout dan transaksi belanja di aplikasi Flutter Anda tetap dapat diuji hingga selesai dengan sukses!
